@@ -3,9 +3,10 @@ import type { PxUserWidgetEvent } from '~/composables/usePxUserWidget'
 /**
  * Turns a widget's `login` event into a server session.
  *
- * Three widgets emit the same token pair this way — <px-user-login>,
- * <px-user-activate-user-and-login> and
- * <px-user-set-password-by-forgot-password-code-and-login> — so the handling
+ * Four widgets emit the same token pair this way — <px-user-login>,
+ * <px-user-activate-user-and-login>,
+ * <px-user-set-password-by-forgot-password-code-and-login> and
+ * <px-user-password-set-and-login> — so the handling
  * lives here rather than in each page.
  */
 export function useWidgetLogin(redirectTo = '/dashboard') {
