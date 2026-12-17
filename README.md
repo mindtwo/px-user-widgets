@@ -63,6 +63,7 @@ You can add the following attributes to a custom element:
 - data-containerId: Unique id for the DOM Element
 - data-app-url: The url of the app you wish to send requests to
 - data-token (only for set-password and activate-user): Token used to authenticate the request
+- data-eip-config-code (only for eip-config): Short-lived code from px-user's `POST /v2/eip/config-code`, requested by your backend. Replaces `data-token`, which px-user has deprecated for this widget and which is only used when no code is given
 
 - stage (optional): The value for PX User Stage if set you can remove window.PX_USER_STAGE = ... from the snippet above
 - tenant (optional): The value for PX User Tenant if set you can remove window.PX_USER_TENANT = ... from the snippet above
