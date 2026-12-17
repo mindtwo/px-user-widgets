@@ -11,8 +11,14 @@ export class PxUserEipConfig extends PxUserBaseWidget {
      * @memberof PxUserLogin
      */
     configureWidget(config) {
-        // Get the token from config
-        config.token = this.config('token');
+        const eipConfigCode = this.config('eipConfigCode');
+
+        if (eipConfigCode) {
+            config.eip_config_code = eipConfigCode;
+        } else {
+            // Deprecated by px-user: the token ends up in the iframe URL
+            config.token = this.config('token');
+        }
 
         config.onSuccess = (response) => this.showSuccess(response);
 
