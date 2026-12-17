@@ -14,7 +14,7 @@ export class PxUserEipConfig extends PxUserBaseWidget {
         // Get the token from config
         config.token = this.config('token');
 
-        config.onSuccess = (response) => {};
+        config.onSuccess = (response) => this.showSuccess(response);
 
         return config;
     }
